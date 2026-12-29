@@ -25,6 +25,8 @@ export const MY_PAGE_TITLES = {
   '/products/luukyone': 'AstroNerd - LuuKyone',
   '/products/burmeal': 'AstroNerd - BurMeal',
   '/products/dropswift': 'AstroNerd - DropSwift',
+  '/products/hosthub': 'AstroNerd - HostHub',
+  '/products/burma-insight': 'AstroNerd - Burma Insight',
   '/products/ever-new-ev-group': 'AstroNerd - Ever New EV Group',
   '/newsroom': 'AstroNerd - သတင်းများ',
 };

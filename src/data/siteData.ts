@@ -9,6 +9,8 @@ export type RoutePath =
   | '/products/luukyone'
   | '/products/burmeal'
   | '/products/dropswift'
+  | '/products/hosthub'
+  | '/products/burma-insight'
   | '/products/ever-new-ev-group'
   | '/newsroom';
 
@@ -48,6 +50,8 @@ export const NAV_ITEMS: NavItem[] = [
       { label: 'LuuKyone', path: '/products/luukyone' },
       { label: 'BurMeal', path: '/products/burmeal' },
       { label: 'DropSwift', path: '/products/dropswift' },
+      { label: 'HostHub', path: '/products/hosthub' },
+      { label: 'Burma Insight', path: '/products/burma-insight' },
       { label: 'Ever New EV Group', path: '/products/ever-new-ev-group' },
     ],
   },
@@ -65,6 +69,8 @@ export const PAGE_TITLES: Record<RoutePath, string> = {
   '/products/luukyone': 'AstroNerd - LuuKyone',
   '/products/burmeal': 'AstroNerd - BurMeal',
   '/products/dropswift': 'AstroNerd - DropSwift',
+  '/products/hosthub': 'AstroNerd - HostHub',
+  '/products/burma-insight': 'AstroNerd - Burma Insight',
   '/products/ever-new-ev-group': 'AstroNerd - Ever New EV Group',
   '/newsroom': 'AstroNerd - Newsroom',
 };
@@ -443,7 +449,7 @@ export const PRODUCTS_DATA = {
     },
     {
       name: 'DropSwift',
-      showTitle: false,
+      showTitle: true,
       path: '/products/dropswift',
       image: '/assets/images/products_s6_i0_33.png',
       imageWidthClass: 'w-[240px] sm:w-[266px]',
@@ -456,8 +462,36 @@ export const PRODUCTS_DATA = {
       ],
     },
     {
+      name: 'HostHub',
+      showTitle: true,
+      path: '/products/hosthub',
+      image: '/assets/aistudio/Gemini_Generated_Image_477efe08ff7b0490_fc7c7785.png',
+      imageWidthClass: 'w-[240px] sm:w-[266px]',
+      deliverables: [
+        'Progressive Web app',
+        'Admin Dashboard',
+        'UI UX',
+        'Development',
+        'Logo and Branding',
+      ],
+    },
+    {
+      name: 'Burma Insight',
+      showTitle: true,
+      path: '/products/burma-insight',
+      image: '/assets/images/home_s5_i5_14.jpg',
+      imageWidthClass: 'w-[220px] sm:w-[250px]',
+      deliverables: [
+        'Progressive Web app',
+        'Admin Dashboard',
+        'UI UX',
+        'Development',
+        'Logo and Branding',
+      ],
+    },
+    {
       name: 'Ever New EV Group',
-      showTitle: false,
+      showTitle: true,
       path: '/products/ever-new-ev-group',
       image: '/assets/images/products_s7_i0_34.png',
       imageWidthClass: 'w-[240px] sm:w-[266px]',
@@ -506,6 +540,8 @@ export const PRODUCT_DETAILS: Record<
   | '/products/luukyone'
   | '/products/burmeal'
   | '/products/dropswift'
+  | '/products/hosthub'
+  | '/products/burma-insight'
   | '/products/ever-new-ev-group',
   ProductDetailData
 > = {
@@ -580,6 +616,22 @@ export const PRODUCT_DETAILS: Record<
     logoClass: 'w-[300px] sm:w-[365px]',
     buttonLabel: 'DropSwift',
     externalUrl: 'https://dropswift.astronerd.me',
+  },
+  '/products/hosthub': {
+    type: 'link',
+    name: 'HostHub',
+    logo: '/assets/aistudio/Gemini_Generated_Image_477efe08ff7b0490_fc7c7785.png',
+    logoClass: 'w-[260px] sm:w-[320px]',
+    buttonLabel: 'HostHub',
+    externalUrl: 'https://hosthub.info',
+  },
+  '/products/burma-insight': {
+    type: 'link',
+    name: 'Burma Insight',
+    logo: '/assets/images/home_s5_i5_14.jpg',
+    logoClass: 'w-[240px] sm:w-[280px]',
+    buttonLabel: 'Burma Insight',
+    externalUrl: 'https://burmainsight.astronerd.me',
   },
   '/products/ever-new-ev-group': {
     type: 'link',

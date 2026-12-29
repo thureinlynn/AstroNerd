@@ -58,6 +58,20 @@ test('searchSiteContent finds matching pages in both English and Myanmar', () =>
   assert.ok(packx.some((r) => r.route === '/products/packx'));
   assert.ok(packx.some((r) => r.route === '/products'));
 
+  assert.equal(normalizeRoute('/products/hosthub/'), '/products/hosthub');
+  assert.equal(getPageTitle('/products/hosthub', 'en'), 'AstroNerd - HostHub');
+  assert.equal(isRouteActive('/products/hosthub', '/products'), true);
+  const hosthub = searchSiteContent('HostHub', 'en');
+  assert.ok(hosthub.some((r) => r.route === '/products/hosthub'));
+  assert.ok(hosthub.some((r) => r.route === '/products'));
+
+  assert.equal(normalizeRoute('/products/burma-insight/'), '/products/burma-insight');
+  assert.equal(getPageTitle('/products/burma-insight', 'en'), 'AstroNerd - Burma Insight');
+  assert.equal(isRouteActive('/products/burma-insight', '/products'), true);
+  const bi = searchSiteContent('Burma Insight', 'en');
+  assert.ok(bi.some((r) => r.route === '/products/burma-insight'));
+  assert.ok(bi.some((r) => r.route === '/products'));
+
   const wp = searchSiteContent('WordPress WooCommerce', 'en');
   assert.equal(wp.length, 1);
   assert.equal(wp[0].route, '/newsroom');

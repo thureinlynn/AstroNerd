@@ -149,7 +149,7 @@ export const SITE_SEARCH_INDEX: SearchEntry[] = [
   {
     route: '/products',
     title: 'Our clients — Products',
-    snippet: 'Enterprise Clients (PackX, Khint Power, LuuKyone, BurMeal, DropSwift, Ever New EV Group) & Other Clients.',
+    snippet: 'Enterprise Clients (PackX, Khint Power, LuuKyone, BurMeal, DropSwift, HostHub, Burma Insight, Ever New EV Group) & Other Clients.',
     keywords: [
       PRODUCTS_DATA.pageTitle,
       PRODUCTS_DATA.enterpriseHeading,
@@ -257,7 +257,7 @@ export const MY_SEARCH_INDEX: SearchEntry[] = [
   {
     route: '/products',
     title: 'လုပ်ငန်းများ — ထုတ်ကုန်များ',
-    snippet: `${MY_PRODUCTS_COPY.enterpriseHeading} (PackX, Khint Power, LuuKyone, BurMeal, DropSwift, Ever New EV Group)`,
+    snippet: `${MY_PRODUCTS_COPY.enterpriseHeading} (PackX, Khint Power, LuuKyone, BurMeal, DropSwift, HostHub, Burma Insight, Ever New EV Group)`,
     keywords: [
       MY_PRODUCTS_COPY.pageTitle,
       MY_PRODUCTS_COPY.enterpriseHeading,
