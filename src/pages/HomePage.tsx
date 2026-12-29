@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { ArrowRight, ArrowUpRight, ChevronDown, X } from 'lucide-react';
 import { AliveIllustration, IllustrationVariant } from '../components/AliveIllustration';
 import { ContactCtaBlock } from '../components/ContactCtaBlock';
+import ParticleDrift from '../components/ParticleDrift';
 import { Reveal } from '../components/Reveal';
 import { MY_HOME_COPY } from '../data/myanmarData';
 import { CONTACT_LINKS, HOME_DATA, Language, RoutePath } from '../data/siteData';
@@ -26,7 +27,6 @@ const ROW2_VARIANTS: IllustrationVariant[] = ['checkout', 'design', 'payment'];
 export function HomePage({ language, onNavigate }: HomePageProps) {
   const isMy = language === 'my';
   const heroRef = useRef<HTMLElement | null>(null);
-  const [parallaxY, setParallaxY] = useState(0);
   const [activeSolution, setActiveSolution] = useState<SolutionItem | null>(null);
 
   const headline = isMy ? MY_HOME_COPY.headline : HOME_DATA.headline;
@@ -52,24 +52,6 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
     ? MY_HOME_COPY.clientSupport.description
     : HOME_DATA.clientSupport.description;
   const ctaHeading = isMy ? MY_HOME_COPY.ctaHeading : HOME_DATA.ctaHeading;
-
-  useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    let rafId = 0;
-    const onScroll = () => {
-      if (rafId) return;
-      rafId = window.requestAnimationFrame(() => {
-        rafId = 0;
-        const clamped = Math.min(window.scrollY, 540);
-        setParallaxY(clamped * 0.16);
-      });
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => {
-      window.removeEventListener('scroll', onScroll);
-      if (rafId) window.cancelAnimationFrame(rafId);
-    };
-  }, []);
 
   useEffect(() => {
     if (!activeSolution) return;
@@ -158,13 +140,13 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
 
   return (
     <div className={`w-full bg-white ${isMy ? 'font-myanmar' : ''}`}>
-      {/* Hero Banner — Creative Responsive Cover (Full Uncropped Art on Mobile + Parallax Spotlight on Desktop) */}
+      {/* Hero Banner — Interactive WebGL ParticleDrift Cover */}
       <section
         ref={heroRef}
         onPointerMove={handleHeroPointerMove}
         onPointerLeave={handleHeroPointerLeave}
         aria-label="AstroNerd Hero Banner"
-        className="relative w-full overflow-hidden bg-gradient-to-br from-[#061c47] via-[#1b2b6b] to-[#332d75]"
+        className="relative w-full overflow-hidden bg-[#030509]"
         style={
           {
             '--spot-x': '50%',
@@ -173,11 +155,11 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
           } as React.CSSProperties
         }
       >
-        {/* Subtle decorative ambient orbital geometry inspired by the AstroNerd HUD artwork */}
+        {/* Subtle decorative ambient orbital geometry */}
         <svg
           aria-hidden="true"
           viewBox="0 0 600 600"
-          className="pointer-events-none absolute -top-28 -right-24 w-[380px] h-[380px] md:w-[560px] md:h-[560px] text-white/[0.07] animate-orbit-slow"
+          className="pointer-events-none absolute -top-28 -right-24 w-[380px] h-[380px] md:w-[560px] md:h-[560px] text-white/[0.06] animate-orbit-slow"
           fill="none"
         >
           <circle cx="300" cy="300" r="240" stroke="currentColor" strokeWidth="1" strokeDasharray="8 14" />
@@ -185,15 +167,11 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
           <circle cx="300" cy="300" r="130" stroke="currentColor" strokeWidth="0.75" />
         </svg>
 
-        {/* Desktop Panoramic Cover with Smooth Parallax + Pointer Spotlight */}
+        {/* Desktop Panoramic ParticleDrift Cover + Pointer Spotlight */}
         <div className="hidden md:block relative w-full h-[500px] lg:h-[550px]">
-          <div
-            className="absolute inset-0 bg-cover bg-[center_58%] bg-no-repeat will-change-transform"
-            style={{
-              backgroundImage: `url("${HOME_DATA.heroBg}")`,
-              transform: `translate3d(0, ${parallaxY}px, 0) scale(1.03)`,
-            }}
-          />
+          <div className="absolute inset-0">
+            <ParticleDrift style={{ minWidth: 0, minHeight: 0 }} />
+          </div>
           {/* Pointer-reactive subtle radial glow */}
           <div
             aria-hidden="true"
@@ -201,13 +179,13 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
             style={{
               opacity: 'var(--spot-o)',
               background:
-                'radial-gradient(460px circle at var(--spot-x) var(--spot-y), rgba(244, 63, 94, 0.14), rgba(99, 102, 241, 0.08) 42%, transparent 72%)',
+                'radial-gradient(460px circle at var(--spot-x) var(--spot-y), rgba(253, 255, 0, 0.08), rgba(99, 102, 241, 0.06) 42%, transparent 72%)',
             }}
           />
           {/* Gentle depth vignette */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b1840]/42 via-transparent to-[#071a42]/24"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#030509]/48 via-transparent to-[#030509]/28"
           />
 
           {/* Clean Scroll-Down Cue */}
@@ -222,56 +200,36 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
           </button>
         </div>
 
-        {/* Mobile Creative Cover Showcase — Full Uncropped 16:9 Framed Artwork + Value Prop + Wave */}
-        <div className="md:hidden relative z-10 pt-[78px] pb-14 px-4">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute top-20 left-1/2 -translate-x-1/2 w-[300px] h-[180px] rounded-full blur-3xl opacity-45"
-            style={{
-              background:
-                'radial-gradient(circle, rgba(244,63,94,0.38) 0%, rgba(79,70,229,0.28) 55%, transparent 100%)',
-            }}
-          />
-
-          {/* Elevated uncropped artwork frame */}
-          <div className="relative max-w-[440px] mx-auto animate-float-slow">
-            <div className="relative rounded-2xl overflow-hidden shadow-[0_22px_50px_rgba(3,10,32,0.62)] ring-1 ring-white/20 bg-[#0b2355]">
-              <img
-                src={HOME_DATA.heroBg}
-                alt="AstroNerd"
-                className="w-full aspect-[16/9] object-cover object-center block"
-                referrerPolicy="no-referrer"
-              />
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.04] to-white/[0.12]"
-              />
-            </div>
-
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 80 80"
-              className="pointer-events-none absolute -bottom-5 -right-3 w-16 h-16 text-[#f43f5e]/55 animate-orbit-reverse"
-              fill="none"
-            >
-              <circle cx="40" cy="40" r="30" stroke="currentColor" strokeWidth="1.5" strokeDasharray="10 8" />
-              <circle cx="40" cy="40" r="21" stroke="white" strokeOpacity="0.35" strokeWidth="1" strokeDasharray="6 6" />
-            </svg>
+        {/* Mobile Full-Bleed ParticleDrift Showcase — Stretches Edge-to-Edge to Screen Top Like Desktop */}
+        <div className="md:hidden relative w-full min-h-[360px] pt-[108px] pb-16 px-4 flex items-center justify-center">
+          <div className="absolute inset-0">
+            <ParticleDrift
+              density={125}
+              dotSize={4}
+              linkDistance={115}
+              hover={150}
+              style={{ minWidth: 0, minHeight: 0 }}
+            />
           </div>
 
-          <div className="relative mt-7 max-w-[360px] mx-auto text-center">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#030509]/42 via-[#030509]/18 to-[#030509]/56"
+          />
+
+          <div className="pointer-events-none relative z-10 max-w-[360px] mx-auto text-center">
             <h1
-              className={`text-[22px] sm:text-[25px] font-semibold text-white text-balance tracking-tight ${
+              className={`text-[24px] sm:text-[26px] font-semibold text-white text-balance tracking-tight drop-shadow-[0_2px_12px_rgba(3,5,9,0.85)] ${
                 isMy ? 'leading-[1.55]' : 'leading-[1.35]'
               }`}
             >
               {headline}
             </h1>
-            <div className="mt-5 flex items-center justify-center gap-3">
+            <div className="pointer-events-auto mt-6 flex items-center justify-center gap-3">
               <button
                 type="button"
                 onClick={() => onNavigate('/services')}
-                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-white text-[#332d75] text-[14px] font-semibold shadow-[0_8px_22px_rgba(3,10,32,0.35)] active:scale-95 transition-transform cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-white text-[#332d75] text-[14px] font-semibold shadow-[0_8px_22px_rgba(3,10,32,0.45)] active:scale-95 transition-transform cursor-pointer whitespace-nowrap"
               >
                 <span>{isMy ? 'ဝန်ဆောင်မှုများ' : 'Explore Services'}</span>
                 <ArrowRight className="w-4 h-4" />
@@ -279,7 +237,7 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
               <button
                 type="button"
                 onClick={() => onNavigate('/contact')}
-                className="inline-flex items-center gap-1 px-4 py-2.5 rounded-full border border-white/30 bg-white/10 backdrop-blur-sm text-white text-[14px] font-medium active:scale-95 transition-transform cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center gap-1 px-4 py-2.5 rounded-full border border-white/35 bg-[#030509]/45 backdrop-blur-sm text-white text-[14px] font-medium active:scale-95 transition-transform cursor-pointer whitespace-nowrap"
               >
                 <span>{isMy ? 'ဆက်သွယ်ရန်' : 'Contact'}</span>
               </button>
