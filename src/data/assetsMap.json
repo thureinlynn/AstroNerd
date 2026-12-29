@@ -1,0 +1,735 @@
+{
+  "/home": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [
+      "/assets/images/home_bg_0_2.png"
+    ],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": []
+      },
+      {
+        "idx": 1,
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/home_s2_i0_3.png",
+            "w": 1088,
+            "h": 775
+          },
+          {
+            "localSrc": "/assets/images/home_s2_i1_4.png",
+            "w": 958,
+            "h": 682
+          },
+          {
+            "localSrc": "/assets/images/home_s2_i2_5.png",
+            "w": 1106,
+            "h": 791
+          }
+        ]
+      },
+      {
+        "idx": 3,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/home_s3_i0_6.png",
+            "w": 1058,
+            "h": 688
+          },
+          {
+            "localSrc": "/assets/images/home_s3_i1_7.png",
+            "w": 1280,
+            "h": 843
+          },
+          {
+            "localSrc": "/assets/images/home_s3_i2_8.png",
+            "w": 1106,
+            "h": 746
+          }
+        ]
+      },
+      {
+        "idx": 4,
+        "imgs": []
+      },
+      {
+        "idx": 5,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/home_s5_i0_9.png",
+            "w": 826,
+            "h": 820
+          },
+          {
+            "localSrc": "/assets/images/home_s5_i1_10.png",
+            "w": 1280,
+            "h": 1279
+          },
+          {
+            "localSrc": "/assets/images/home_s5_i2_11.png",
+            "w": 868,
+            "h": 868
+          },
+          {
+            "localSrc": "/assets/images/home_s5_i3_12.png",
+            "w": 1024,
+            "h": 1024
+          },
+          {
+            "localSrc": "/assets/images/home_s5_i4_13.jpg",
+            "w": 490,
+            "h": 512
+          },
+          {
+            "localSrc": "/assets/images/home_s5_i5_14.jpg",
+            "w": 981,
+            "h": 1024
+          }
+        ]
+      },
+      {
+        "idx": 6,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/home_s6_i0_15.png",
+            "w": 1047,
+            "h": 803
+          }
+        ]
+      },
+      {
+        "idx": 7,
+        "imgs": []
+      },
+      {
+        "idx": 8,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/home_s8_i0_16.png",
+            "w": 1226,
+            "h": 703
+          }
+        ]
+      },
+      {
+        "idx": 9,
+        "imgs": []
+      },
+      {
+        "idx": 10,
+        "imgs": []
+      }
+    ]
+  },
+  "/recycle": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [
+      "/assets/images/recycle_bg_0_17.png"
+    ],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": []
+      },
+      {
+        "idx": 1,
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/recycle_s2_i0_18.png",
+            "w": 864,
+            "h": 965
+          }
+        ]
+      },
+      {
+        "idx": 3,
+        "imgs": []
+      },
+      {
+        "idx": 4,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/recycle_s4_i0_19.png",
+            "w": 864,
+            "h": 759
+          }
+        ]
+      },
+      {
+        "idx": 5,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/recycle_s5_i0_20.png",
+            "w": 864,
+            "h": 862
+          }
+        ]
+      },
+      {
+        "idx": 6,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/recycle_s6_i0_21.png",
+            "w": 1184,
+            "h": 754
+          }
+        ]
+      },
+      {
+        "idx": 7,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/recycle_s7_i0_22.png",
+            "w": 864,
+            "h": 662
+          },
+          {
+            "localSrc": "/assets/images/recycle_s7_i1_23.png",
+            "w": 864,
+            "h": 662
+          }
+        ]
+      },
+      {
+        "idx": 8,
+        "imgs": []
+      }
+    ]
+  },
+  "/services": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": []
+      },
+      {
+        "idx": 1,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/services_s1_i0_24.png",
+            "w": 793,
+            "h": 688
+          }
+        ]
+      },
+      {
+        "idx": 2,
+        "imgs": []
+      },
+      {
+        "idx": 3,
+        "imgs": []
+      },
+      {
+        "idx": 4,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/services_s4_i0_25.png",
+            "w": 647,
+            "h": 618
+          }
+        ]
+      },
+      {
+        "idx": 5,
+        "imgs": []
+      },
+      {
+        "idx": 6,
+        "imgs": []
+      },
+      {
+        "idx": 7,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/services_s7_i0_26.png",
+            "w": 938,
+            "h": 888
+          }
+        ]
+      },
+      {
+        "idx": 8,
+        "imgs": []
+      },
+      {
+        "idx": 9,
+        "imgs": []
+      },
+      {
+        "idx": 10,
+        "imgs": []
+      },
+      {
+        "idx": 11,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/services_s11_i0_27.png",
+            "w": 986,
+            "h": 871
+          }
+        ]
+      },
+      {
+        "idx": 12,
+        "imgs": []
+      },
+      {
+        "idx": 13,
+        "imgs": []
+      },
+      {
+        "idx": 14,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/home_s8_i0_16.png",
+            "w": 1226,
+            "h": 703
+          }
+        ]
+      },
+      {
+        "idx": 15,
+        "imgs": []
+      },
+      {
+        "idx": 16,
+        "imgs": []
+      }
+    ]
+  },
+  "/contact": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": []
+      },
+      {
+        "idx": 1,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/contact_s1_i0_28.png",
+            "w": 1006,
+            "h": 732
+          }
+        ]
+      },
+      {
+        "idx": 2,
+        "imgs": []
+      },
+      {
+        "idx": 3,
+        "imgs": []
+      },
+      {
+        "idx": 4,
+        "imgs": []
+      },
+      {
+        "idx": 5,
+        "imgs": []
+      },
+      {
+        "idx": 6,
+        "imgs": []
+      },
+      {
+        "idx": 7,
+        "imgs": []
+      },
+      {
+        "idx": 8,
+        "imgs": []
+      }
+    ]
+  },
+  "/products": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": []
+      },
+      {
+        "idx": 1,
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_s2_i0_29.png",
+            "w": 1280,
+            "h": 864
+          }
+        ]
+      },
+      {
+        "idx": 3,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_s3_i0_30.jpg",
+            "w": 1280,
+            "h": 1091
+          }
+        ]
+      },
+      {
+        "idx": 4,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_s4_i0_31.png",
+            "w": 1024,
+            "h": 873
+          }
+        ]
+      },
+      {
+        "idx": 5,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_s5_i0_32.png",
+            "w": 1280,
+            "h": 1091
+          }
+        ]
+      },
+      {
+        "idx": 6,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_s6_i0_33.png",
+            "w": 1024,
+            "h": 962
+          }
+        ]
+      },
+      {
+        "idx": 7,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_s7_i0_34.png",
+            "w": 1024,
+            "h": 901
+          }
+        ]
+      },
+      {
+        "idx": 8,
+        "imgs": []
+      },
+      {
+        "idx": 9,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_s9_i0_35.jpg",
+            "w": 500,
+            "h": 416
+          },
+          {
+            "localSrc": "/assets/images/products_s9_i1_36.jpg",
+            "w": 960,
+            "h": 915
+          },
+          {
+            "localSrc": "/assets/images/products_s9_i2_37.png",
+            "w": 922,
+            "h": 922
+          },
+          {
+            "localSrc": "/assets/images/products_s9_i3_38.jpg",
+            "w": 200,
+            "h": 188
+          }
+        ]
+      },
+      {
+        "idx": 10,
+        "imgs": []
+      }
+    ]
+  },
+  "/newsroom": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": []
+      },
+      {
+        "idx": 1,
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "imgs": []
+      },
+      {
+        "idx": 3,
+        "imgs": []
+      },
+      {
+        "idx": 4,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/newsroom_s4_i0_39.jpg",
+            "w": 1280,
+            "h": 1067
+          }
+        ]
+      },
+      {
+        "idx": 5,
+        "imgs": []
+      },
+      {
+        "idx": 6,
+        "imgs": []
+      }
+    ]
+  },
+  "/products/packx": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_packx_s0_i0_40.png",
+            "w": 1280,
+            "h": 786
+          }
+        ]
+      },
+      {
+        "idx": 1,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_packx_s1_i0_41.jpg",
+            "w": 1280,
+            "h": 645
+          }
+        ]
+      },
+      {
+        "idx": 2,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_packx_s2_i0_42.jpg",
+            "w": 1280,
+            "h": 720
+          }
+        ]
+      },
+      {
+        "idx": 3,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_packx_s3_i0_43.png",
+            "w": 1189,
+            "h": 764
+          }
+        ]
+      },
+      {
+        "idx": 4,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_packx_s4_i0_44.png",
+            "w": 1280,
+            "h": 585
+          }
+        ]
+      },
+      {
+        "idx": 5,
+        "imgs": []
+      }
+    ]
+  },
+  "/products/khint-power": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_khint-power_s0_i0_45.jpg",
+            "w": 1280,
+            "h": 895
+          }
+        ]
+      },
+      {
+        "idx": 1,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_khint-power_s1_i0_46.jpg",
+            "w": 1280,
+            "h": 720
+          }
+        ]
+      },
+      {
+        "idx": 2,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_khint-power_s2_i0_47.jpg",
+            "w": 1280,
+            "h": 720
+          }
+        ]
+      },
+      {
+        "idx": 3,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_khint-power_s3_i0_48.png",
+            "w": 1280,
+            "h": 477
+          }
+        ]
+      },
+      {
+        "idx": 4,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_khint-power_s4_i0_49.png",
+            "w": 1280,
+            "h": 584
+          }
+        ]
+      },
+      {
+        "idx": 5,
+        "imgs": []
+      }
+    ]
+  },
+  "/products/luukyone": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_luukyone_s0_i0_50.png",
+            "w": 941,
+            "h": 1024
+          }
+        ]
+      },
+      {
+        "idx": 1,
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "imgs": []
+      }
+    ]
+  },
+  "/products/burmeal": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_burmeal_s0_i0_51.png",
+            "w": 1280,
+            "h": 899
+          }
+        ]
+      },
+      {
+        "idx": 1,
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "imgs": []
+      }
+    ]
+  },
+  "/products/dropswift": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_dropswift_s0_i0_52.png",
+            "w": 1024,
+            "h": 668
+          }
+        ]
+      },
+      {
+        "idx": 1,
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "imgs": []
+      }
+    ]
+  },
+  "/products/ever-new-ev-group": {
+    "headerLogo": "/assets/images/header_logo_1.png",
+    "favicon": null,
+    "bgImgs": [],
+    "secImgs": [
+      {
+        "idx": 0,
+        "imgs": [
+          {
+            "localSrc": "/assets/images/products_ever-new-ev-group_s0_i0_53.png",
+            "w": 1024,
+            "h": 574
+          }
+        ]
+      },
+      {
+        "idx": 1,
+        "imgs": []
+      },
+      {
+        "idx": 2,
+        "imgs": []
+      }
+    ]
+  }
+}

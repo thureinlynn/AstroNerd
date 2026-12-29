@@ -1,0 +1,6 @@
+{
+  "name": "AstroNerd",
+  "description": "Bringing Tech Solutions Straight to You - Websites, Applications, Online Stores, POS, UI/UX, Payment Integration, and Eco-Friendly Recycled Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
