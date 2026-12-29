@@ -219,15 +219,15 @@ export function AliveIllustration({
         )}
       </svg>
 
-      {/* Alive breathing & gently acting illustration layer */}
+      {/* Alive breathing & gently acting illustration layer (mix-blend-multiply on the stacking-context wrapper so white backgrounds become truly transparent against the aura & card) */}
       <div
-        className={`relative z-10 w-full h-full flex items-center justify-center ${MOTION_CLASS[variant]} transition-transform duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:scale-108`}
+        className={`relative z-10 w-full h-full flex items-center justify-center mix-blend-multiply ${MOTION_CLASS[variant]} transition-transform duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:scale-108`}
         style={{ animationDelay: motionDelay }}
       >
         <img
           src={src}
           alt={alt}
-          className={`${imgClassName} mix-blend-multiply`}
+          className={imgClassName}
           referrerPolicy="no-referrer"
         />
       </div>
