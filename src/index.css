@@ -144,6 +144,15 @@
   }
 }
 
+@keyframes caretBlink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
 /* Living character & human illustration motion personalities */
 @keyframes aliveWorkspace {
   0%, 100% {
@@ -340,6 +349,10 @@
   animation: cueBounce 2.2s ease-in-out infinite;
 }
 
+.animate-caret-blink {
+  animation: caretBlink 0.9s steps(1, end) infinite;
+}
+
 .alive-workspace {
   animation: aliveWorkspace 4.8s ease-in-out infinite;
 }
@@ -441,6 +454,7 @@
   .animate-float-slow,
   .animate-globe-turn,
   .animate-cue-bounce,
+  .animate-caret-blink,
   .alive-workspace,
   .alive-builder,
   .alive-commerce,

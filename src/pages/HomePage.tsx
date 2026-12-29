@@ -5,6 +5,7 @@ import { AliveIllustration, IllustrationVariant } from '../components/AliveIllus
 import { ContactCtaBlock } from '../components/ContactCtaBlock';
 import ParticleDrift from '../components/ParticleDrift';
 import { Reveal } from '../components/Reveal';
+import { TypewriterText } from '../components/TypewriterText';
 import { MY_HOME_COPY } from '../data/myanmarData';
 import { CONTACT_LINKS, HOME_DATA, Language, RoutePath } from '../data/siteData';
 
@@ -185,8 +186,21 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
           {/* Gentle depth vignette */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#030509]/48 via-transparent to-[#030509]/28"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#030509]/52 via-[#030509]/14 to-[#030509]/34"
           />
+
+          {/* Centered Desktop Cover Headline with Typing Style Appear & Disappear */}
+          <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center px-6 pt-6 pb-10">
+            <div className="max-w-[820px] mx-auto text-center">
+              <h1
+                className={`text-[32px] lg:text-[42px] font-semibold text-white text-center text-balance tracking-tight drop-shadow-[0_4px_20px_rgba(3,5,9,0.92)] ${
+                  isMy ? 'leading-[1.52]' : 'leading-[1.26]'
+                }`}
+              >
+                <TypewriterText text={headline} locale={isMy ? 'my' : 'en'} />
+              </h1>
+            </div>
+          </div>
 
           {/* Clean Scroll-Down Cue */}
           <button
@@ -223,7 +237,7 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
                 isMy ? 'leading-[1.55]' : 'leading-[1.35]'
               }`}
             >
-              {headline}
+              <TypewriterText text={headline} locale={isMy ? 'my' : 'en'} />
             </h1>
             <div className="pointer-events-auto mt-6 flex items-center justify-center gap-3">
               <button
@@ -259,21 +273,8 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
         </svg>
       </section>
 
-      {/* Main Headline (Desktop; mobile headline is integrated into the hero showcase above) */}
-      <section id="solutions" className="hidden md:block w-full pt-12 pb-8 px-4 scroll-mt-[72px]">
-        <Reveal className="max-w-[780px] mx-auto">
-          <h1
-            className={`text-[30px] lg:text-[36px] font-semibold text-[#332d75] text-center text-balance tracking-tight ${
-              isMy ? 'leading-[1.55]' : 'leading-[1.28]'
-            }`}
-          >
-            {headline}
-          </h1>
-        </Reveal>
-      </section>
-
       {/* Services Grid Row 1: Website, Application, Online Store */}
-      <section className="w-full py-5 px-4 scroll-mt-[72px]">
+      <section id="solutions" className="w-full pt-8 md:pt-12 pb-5 px-4 scroll-mt-[72px]">
         <div className="max-w-[1154px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-[28px]">
           {solutionsRow1.map((item, idx) => renderSolutionCard(item, idx, 0))}
         </div>

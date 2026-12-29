@@ -79,3 +79,19 @@ export function estimateReadingMinutes(textChunks: string[], wordsPerMinute = 20
   const wordCount = joined.split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.ceil(wordCount / wordsPerMinute));
 }
+
+export function splitGraphemes(text: string, locale = 'en'): string[] {
+  if (!text) return [];
+  const IntlWithSegmenter = Intl as typeof Intl & {
+    Segmenter?: new (
+      locales?: string | string[],
+      options?: { granularity?: 'grapheme' | 'word' | 'sentence' }
+    ) => { segment(input: string): Iterable<{ segment: string }> };
+  };
+  if (typeof IntlWithSegmenter.Segmenter === 'function') {
+    const segmenter = new IntlWithSegmenter.Segmenter(locale, { granularity: 'grapheme' });
+    return Array.from(segmenter.segment(text), (s) => s.segment);
+  }
+  return Array.from(text);
+}
+

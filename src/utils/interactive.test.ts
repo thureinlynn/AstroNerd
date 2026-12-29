@@ -6,6 +6,7 @@ import {
   cycleIndex,
   estimateReadingMinutes,
   getQuickSearchSuggestions,
+  splitGraphemes,
 } from './interactive';
 
 test('computeScrollProgress clamps between 0 and 1 safely', () => {
@@ -40,4 +41,14 @@ test('CAPACITY_SPECS defines both 500gb and 1tb drives', () => {
 test('estimateReadingMinutes returns at least 1 minute', () => {
   assert.equal(estimateReadingMinutes(['']), 1);
   assert.equal(estimateReadingMinutes(['word '.repeat(450)]), 3);
+});
+
+test('splitGraphemes preserves English characters and Myanmar combining syllables', () => {
+  const en = splitGraphemes('Hi!', 'en');
+  assert.deepEqual(en, ['H', 'i', '!']);
+
+  const myText = 'နည်းပညာ';
+  const my = splitGraphemes(myText, 'my');
+  assert.ok(my.length > 0 && my.length < Array.from(myText).length);
+  assert.equal(my.join(''), myText);
 });
