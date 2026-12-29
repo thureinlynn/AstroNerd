@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { BackToTop } from './components/BackToTop';
 import { Footer } from './components/Footer';
 import { Navbar } from './components/Navbar';
 import { SearchOverlay } from './components/SearchOverlay';
@@ -73,9 +74,15 @@ export default function App() {
     if (route === '/products') return <ProductsPage language={language} onNavigate={navigate} />;
     if (route === '/newsroom') return <NewsroomPage language={language} />;
     if (route in PRODUCT_DETAILS) {
-      return <ProductDetailPage route={route as keyof typeof PRODUCT_DETAILS} />;
+      return (
+        <ProductDetailPage
+          route={route as keyof typeof PRODUCT_DETAILS}
+          language={language}
+          onNavigate={navigate}
+        />
+      );
     }
-    return <HomePage language={language} />;
+    return <HomePage language={language} onNavigate={navigate} />;
   };
 
   return (
@@ -87,8 +94,13 @@ export default function App() {
         onNavigate={navigate}
         onOpenSearch={() => setSearchOpen(true)}
       />
-      <main className="flex-1 w-full">{renderPage()}</main>
+      <main key={route} className="flex-1 w-full animate-page-enter">
+        <div key={language} className="w-full animate-lang-swap">
+          {renderPage()}
+        </div>
+      </main>
       <Footer />
+      <BackToTop />
       <SearchOverlay
         isOpen={searchOpen}
         language={language}

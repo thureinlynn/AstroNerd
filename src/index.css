@@ -19,3 +19,450 @@
 .font-myanmar {
   font-family: "Noto Sans Myanmar", "Montserrat", sans-serif;
 }
+
+/* Smooth modern UI keyframes (compositor-only: transform & opacity) */
+/* NOTE: pageEnter & langSwap use 'backwards' fill-mode so they end with transform: none
+   and never trap position: fixed modals/lightboxes inside a transformed ancestor! */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes langSwap {
+  0% {
+    opacity: 0.3;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dropdownReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawerSlideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes backdropFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes searchBarSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes orbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes globeTurn {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  45% {
+    transform: rotate(180deg) scale(1.12);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes cueBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+/* Living character & human illustration motion personalities */
+@keyframes aliveWorkspace {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  30% {
+    transform: translate3d(2px, -5px, 0) rotate(0.9deg);
+  }
+  65% {
+    transform: translate3d(-2px, -2px, 0) rotate(-0.8deg);
+  }
+}
+
+@keyframes aliveBuilder {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  25% {
+    transform: translate3d(0, -6px, 0) scale(1.018);
+  }
+  55% {
+    transform: translate3d(2px, -2px, 0) scale(1.008) rotate(0.7deg);
+  }
+  80% {
+    transform: translate3d(-2px, -5px, 0) scale(1.014) rotate(-0.7deg);
+  }
+}
+
+@keyframes aliveCommerce {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  35% {
+    transform: translate3d(-4px, -4px, 0) rotate(-1.2deg);
+  }
+  70% {
+    transform: translate3d(4px, -6px, 0) rotate(1deg);
+  }
+}
+
+@keyframes aliveCheckout {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  40% {
+    transform: translate3d(0, -5px, 0) scale(1.022);
+  }
+  70% {
+    transform: translate3d(-1px, -2px, 0) scale(1.006);
+  }
+}
+
+@keyframes aliveDesign {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(3px, -5px, 0) rotate(1.1deg);
+  }
+  60% {
+    transform: translate3d(-3px, -3px, 0) rotate(-1.2deg);
+  }
+}
+
+@keyframes alivePayment {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  30% {
+    transform: translate3d(4px, -5px, 0) rotate(1.2deg);
+  }
+  65% {
+    transform: translate3d(-3px, -2px, 0) rotate(-0.9deg);
+  }
+}
+
+@keyframes aliveSupport {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  20% {
+    transform: translate3d(0, -4px, 0) rotate(-1.1deg);
+  }
+  50% {
+    transform: translate3d(2px, -7px, 0) rotate(0.9deg);
+  }
+  80% {
+    transform: translate3d(-2px, -3px, 0) rotate(-0.5deg);
+  }
+}
+
+@keyframes aliveAccentFloat {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translate3d(3px, -9px, 0) scale(1.12);
+  }
+}
+
+@keyframes aliveAccentDrift {
+  0%, 100% {
+    opacity: 0.35;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    opacity: 0.85;
+    transform: translate3d(-5px, -7px, 0) rotate(14deg);
+  }
+}
+
+@keyframes aliveAuraPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes aliveRingSweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes aliveSignalPing {
+  0% {
+    opacity: 0.65;
+    transform: scale(0.8);
+  }
+  70% {
+    opacity: 0;
+    transform: scale(1.55);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.55);
+  }
+}
+
+.animate-page-enter {
+  animation: pageEnter 380ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.animate-lang-swap {
+  animation: langSwap 300ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.animate-dropdown-reveal {
+  animation: dropdownReveal 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-drawer-slide {
+  animation: drawerSlideIn 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-backdrop-fade {
+  animation: backdropFadeIn 200ms ease-out both;
+}
+
+.animate-search-bar {
+  animation: searchBarSlideDown 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-modal-in {
+  animation: modalScaleIn 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-orbit-slow {
+  animation: orbitSpin 28s linear infinite;
+}
+
+.animate-orbit-reverse {
+  animation: orbitSpinReverse 18s linear infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-globe-turn {
+  animation: globeTurn 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-cue-bounce {
+  animation: cueBounce 2.2s ease-in-out infinite;
+}
+
+.alive-workspace {
+  animation: aliveWorkspace 4.8s ease-in-out infinite;
+}
+
+.alive-builder {
+  animation: aliveBuilder 4.2s ease-in-out infinite;
+}
+
+.alive-commerce {
+  animation: aliveCommerce 5.1s ease-in-out infinite;
+}
+
+.alive-checkout {
+  animation: aliveCheckout 3.9s ease-in-out infinite;
+}
+
+.alive-design {
+  animation: aliveDesign 4.6s ease-in-out infinite;
+}
+
+.alive-payment {
+  animation: alivePayment 4.3s ease-in-out infinite;
+}
+
+.alive-support {
+  animation: aliveSupport 4.4s ease-in-out infinite;
+}
+
+.alive-accent-float {
+  animation: aliveAccentFloat 3.6s ease-in-out infinite;
+}
+
+.alive-accent-drift {
+  animation: aliveAccentDrift 4.4s ease-in-out infinite;
+}
+
+.alive-aura-pulse {
+  animation: aliveAuraPulse 4.8s ease-in-out infinite;
+}
+
+.alive-ring-sweep {
+  animation: aliveRingSweep 18s linear infinite;
+}
+
+.alive-signal-ping {
+  animation: aliveSignalPing 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.reveal-base {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 520ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.nav-underline {
+  position: relative;
+}
+
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 2px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  border-radius: 1px;
+}
+
+.nav-underline:hover::after,
+.nav-underline[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-page-enter,
+  .animate-lang-swap,
+  .animate-dropdown-reveal,
+  .animate-drawer-slide,
+  .animate-backdrop-fade,
+  .animate-search-bar,
+  .animate-modal-in,
+  .animate-orbit-slow,
+  .animate-orbit-reverse,
+  .animate-float-slow,
+  .animate-globe-turn,
+  .animate-cue-bounce,
+  .alive-workspace,
+  .alive-builder,
+  .alive-commerce,
+  .alive-checkout,
+  .alive-design,
+  .alive-payment,
+  .alive-support,
+  .alive-accent-float,
+  .alive-accent-drift,
+  .alive-aura-pulse,
+  .alive-ring-sweep,
+  .alive-signal-ping {
+    animation: none !important;
+  }
+
+  .reveal-base {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .nav-underline::after {
+    transition: none !important;
+  }
+}
